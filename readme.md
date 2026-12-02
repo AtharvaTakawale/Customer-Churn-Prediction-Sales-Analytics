@@ -147,7 +147,7 @@ Custom features significantly improved performance:
 
 
 
-git clone https://github.com/AniketanandSandipkumar/Customer-Churn-Analysis-ML-Project.git
+git clone [https://github.com/AtharvaTakawale/Customer-Churn-Prediction-Sales-Analytics.git]
 
 cd Customer-Churn-Analysis-ML-Project
 
@@ -284,8 +284,7 @@ Churn Probability: 0.73
 
 # 👨‍💻 Author
 
-**Aniketanand Sandipkumar**  
-Aspiring Data Scientist | Machine Learning Enthusiast  
+**Atharva Takawale**    
 
 📫 Open to internships, entry-level roles, and ML projects  
 
